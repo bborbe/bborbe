@@ -34,7 +34,12 @@ Every task starts as a Markdown file in one of my Obsidian vaults. I can assign 
 ### 4. Decide what needs me
 
 - **[Claude Supervisor](https://github.com/bborbe/claude-supervisor)** — Organises my local Claude Code sessions. Workers ask their managers first, and each level answers what it can.
-- **Attention Controller** — My board for the questions that are left. It lets me keep about twenty things moving at once.
+- **[Attention Controller](https://github.com/bborbe/attention-controller)** — My board for the questions that are left. It lets me keep about twenty things moving at once.
+
+### 5. Read how it works
+
+- **[Vault docs](https://github.com/bborbe/vault/tree/master/docs)** — How a task file is written: the task format, status and phase, goals and topics.
+- **[Agent docs](https://github.com/bborbe/agent/tree/master/docs)** — How a task reaches an agent and comes back, from the controller through Kafka to the Kubernetes job.
 
 ## Go and Kafka
 
