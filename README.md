@@ -10,9 +10,9 @@ I build Go libraries, systems that run on Kubernetes, and tools for working with
 
 </div>
 
-## Workspace for People and Agents
+## My Task-Driven, AI-First Workspace
 
-My notes and tasks live in Obsidian vaults for work, personal projects and family. Each task is a Markdown file that I can assign to a person or an AI agent. Here is what happens with a code review.
+Every task starts as a Markdown file in one of my Obsidian vaults. I can assign it to myself, a colleague, a family member or an AI agent. If an agent can do it, an agent gets it, and only the questions it can't resolve reach me. Here is how that works for a code review.
 
 ### 1. Find the context
 
