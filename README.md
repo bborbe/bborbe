@@ -1,34 +1,56 @@
+<div align="center">
+
 # Benjamin Borbe
 
-I'm a software engineer in Wiesbaden, Germany. I write Go libraries, build systems that run on Kubernetes, and make tools for the way I work with people and AI agents. For fun, I build browser games.
+**Software engineer in Wiesbaden, Germany**
+
+I build Go libraries, systems that run on Kubernetes, and tools for working with people and AI agents.
+
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-444444?style=flat-square&logo=apachekafka&logoColor=white)
+
+</div>
 
 ## Workspace for People and Agents
 
-My notes and tasks live in Obsidian, in separate vaults for work, personal projects and family. Each task is a Markdown file with an assignee: me, a colleague, someone in my family or an AI agent. One tool led to the next. Here is how they fit together, with a code review as the example.
+My notes and tasks live in Obsidian vaults for work, personal projects and family. Each task is a Markdown file that I can assign to a person or an AI agent. Here is what happens with a code review.
 
-1. **Find the context.** [Git AI Sync](https://github.com/bborbe/git-ai-sync) keeps the vaults in sync through GitHub. [Semantic Search](https://github.com/bborbe/semantic-search) finds notes by meaning, so an agent doesn't need to know a filename. As my vaults grew, Obsidian got slow, so I started contributing to [Rustidian](https://github.com/MasihMoafi/rustidian).
-2. **Assign the work.** [Vault CLI](https://github.com/bborbe/vault-cli) manages tasks and goals, [Vault API](https://github.com/bborbe/vault-api) offers them over HTTP, and [Vault UI](https://github.com/bborbe/vault-ui) shows who is working on what. The review can go to a colleague or to a review agent.
-3. **Run the agents.** My laptop couldn't keep up with all of them, so the specialists run on Kubernetes. The [agent framework](https://github.com/bborbe/agent) passes the task through Kafka and starts a job that does the review and records the result. Release agents work the same way, and so does [Dark Factory](https://github.com/bborbe/dark-factory), which turns prompts into commits. [Claude Code Router](https://github.com/bborbe/claude-code-router) connects local and cluster agents to different AI providers.
-4. **Decide what needs me.** Once agents did most of the work, my attention became the bottleneck. [Claude Supervisor](https://github.com/bborbe/claude-supervisor) arranges the Claude Code sessions on my laptop as a tree: a fleet manager, topic managers for weeks or months of work, goal managers for up to a week, and workers that write the code. A worker asks its manager first, and each level answers what it can. Only the remaining questions reach my board, the Attention Controller. That lets me keep about twenty things moving at once.
+### 1. Find the context
+
+- **[Git AI Sync](https://github.com/bborbe/git-ai-sync)** — Keeps the vaults in sync through GitHub.
+- **[Semantic Search](https://github.com/bborbe/semantic-search)** — Finds notes by meaning, so an agent doesn't need to know a filename.
+
+### 2. Assign the work
+
+- **[Vault CLI](https://github.com/bborbe/vault-cli)** — Manages tasks and goals. The review goes to a colleague or a review agent.
+- **[Vault API](https://github.com/bborbe/vault-api)** — Offers the same tasks and goals over HTTP.
+- **[Vault UI](https://github.com/bborbe/vault-ui)** — Shows who is working on what.
+
+### 3. Run the agents
+
+- **[Agent framework](https://github.com/bborbe/agent)** — Passes the task through Kafka and starts a Kubernetes job that does the review.
+- **[Dark Factory](https://github.com/bborbe/dark-factory)** — Turns prompts into commits.
+- **[Claude Code Router](https://github.com/bborbe/claude-code-router)** — Connects local and cluster agents to different AI providers.
+
+### 4. Decide what needs me
+
+- **[Claude Supervisor](https://github.com/bborbe/claude-supervisor)** — Organises my local Claude Code sessions. Workers ask their managers first, and each level answers what it can.
+- **Attention Controller** — My board for the questions that are left. It lets me keep about twenty things moving at once.
 
 ## Go and Kafka
 
-- [kafka](https://github.com/bborbe/kafka): Go library for working with Kafka, with batch processing, transactions and metrics.
-- [kafka-topic-backup](https://github.com/bborbe/kafka-topic-backup): incremental backup and restore for Kafka topics, one partition at a time.
-- Smaller Go libraries I use everywhere: [run](https://github.com/bborbe/run) for concurrent functions, [errors](https://github.com/bborbe/errors) and [cron](https://github.com/bborbe/cron).
+- **[kafka](https://github.com/bborbe/kafka)** — Go library for Kafka, with batch processing, transactions and metrics.
+- **[kafka-topic-backup](https://github.com/bborbe/kafka-topic-backup)** — Incremental backup and restore for Kafka topics.
+- **[run](https://github.com/bborbe/run)** · **[errors](https://github.com/bborbe/errors)** · **[cron](https://github.com/bborbe/cron)** — Smaller Go libraries I use across projects.
 
-## Other tools I built
+## Other tools and contributions
 
-- [TeamVault CLI](https://github.com/Seibert-Data/teamvault-cli): use the TeamVault password manager from the command line. I created it, and it now lives at Seibert-Data.
-- [tts](https://github.com/bborbe/tts): a speech server written in Rust that runs locally on Apple Silicon Macs.
-
-## Projects I like and contribute to
-
-- [TeamVault](https://github.com/seibert-media/teamvault): a self-hosted password manager for teams. I added options for syslog and the bind address.
-- [Rustidian](https://github.com/MasihMoafi/rustidian): a native Markdown editor that opens Obsidian vaults. I work on macOS integration and faster loading of large vaults.
+- **[TeamVault CLI](https://github.com/Seibert-Data/teamvault-cli)** — Command-line client I built for the TeamVault password manager. It now lives at Seibert-Data.
+- **[tts](https://github.com/bborbe/tts)** — Local speech server for Apple Silicon Macs, written in Rust.
+- **[TeamVault](https://github.com/seibert-media/teamvault)** — Self-hosted password manager for teams. I added options for syslog and the bind address.
+- **[Rustidian](https://github.com/MasihMoafi/rustidian)** — Native Markdown editor for Obsidian vaults. I work on macOS integration and faster loading of large vaults.
 
 ## For fun
 
-- [Echo Sky Run](https://bborbe.github.io/echo-sky-run/): a platformer where you can stand on an echo of yourself.
-- [Driftline](https://bborbe.github.io/driftline/): a racing game where you chase the ghost of your best lap.
-- [All my browser games](https://bborbe.github.io/games/)
+- **[Echo Sky Run](https://bborbe.github.io/echo-sky-run/)** — A platformer where you can stand on an echo of yourself.
+- **[Driftline](https://bborbe.github.io/driftline/)** — A racing game where you chase the ghost of your best lap.
+- **[All my browser games](https://bborbe.github.io/games/)**
